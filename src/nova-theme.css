@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+
+/* Engine-owned (Nova): this site's palette as theme tokens.
+   Written from the plan's palette; rewritten when the site is planned
+   again. Tailwind reads these through tailwind.config.js, so
+   `bg-background`, `text-foreground`, `bg-primary`, `text-muted-foreground`,
+   `border-border` and the rest are this site's colours. */
+:root {
+  --background: 42.9 41.2% 96.7%;
+  --foreground: 172 17.2% 17.1%;
+  --card: 0 0% 100%;
+  --card-foreground: 172 17.2% 17.1%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 172 17.2% 17.1%;
+  --primary: 175.7 56% 19.6%;
+  --primary-foreground: 42.9 41.2% 96.7%;
+  --secondary: 50 12% 90.2%;
+  --secondary-foreground: 172 17.2% 17.1%;
+  --muted: 50 14.3% 91.8%;
+  --muted-foreground: 168 5.3% 37.3%;
+  --accent: 32.7 47.8% 95.5%;
+  --accent-foreground: 172 17.2% 17.1%;
+  --destructive: 0 72.2% 50.6%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 60 5.4% 85.5%;
+  --input: 60 5.4% 85.5%;
+  --ring: 175.7 56% 19.6%;
+  --brand: 20 61.9% 87.6%;
+  --nova-background: #faf8f3;
+  --nova-text: #243331;
+  --nova-primary: #164e4a;
+  --nova-accent: #f3d9cc;
+  --nova-surface: #ffffff;
+  --nova-foreground: #243331;
+  --nova-card: #ffffff;
+  --nova-muted: #edece7;
+  --nova-muted-foreground: #5a6462;
+  --nova-border: #dcdcd8;
+  --nova-primary-foreground: #faf8f3;
+  --font-heading: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  color-scheme: light;
+}
+
+/* The other look: used only while a light/dark toggle has switched to it.
+   A site without a toggle never shows it. */
+:root:where(.dark) {
+  --background: 180 10.3% 11.4%;
+  --foreground: 42.9 41.2% 96.7%;
+  --card: 180 7.1% 16.5%;
+  --card-foreground: 42.9 41.2% 96.7%;
+  --popover: 180 7.1% 16.5%;
+  --popover-foreground: 42.9 41.2% 96.7%;
+  --primary: 174.7 13.8% 51.8%;
+  --primary-foreground: 180 10.3% 11.4%;
+  --secondary: 180 5.4% 18.2%;
+  --secondary-foreground: 42.9 41.2% 96.7%;
+  --muted: 180 7.1% 16.5%;
+  --muted-foreground: 100 1.4% 58.6%;
+  --accent: 120 1.8% 22.4%;
+  --accent-foreground: 42.9 41.2% 96.7%;
+  --destructive: 0 72.2% 50.6%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 180 4.2% 23.3%;
+  --input: 180 4.2% 23.3%;
+  --ring: 174.7 13.8% 51.8%;
+  --brand: 20 61.9% 87.6%;
+  --nova-background: #1a2020;
+  --nova-text: #faf8f3;
+  --nova-primary: #739592;
+  --nova-accent: #f3d9cc;
+  --nova-surface: #272d2d;
+  --nova-foreground: #faf8f3;
+  --nova-card: #272d2d;
+  --nova-muted: #272d2d;
+  --nova-muted-foreground: #959794;
+  --nova-border: #393e3e;
+  --nova-primary-foreground: #1a2020;
+  color-scheme: dark;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
